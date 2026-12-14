@@ -1,38 +1,38 @@
 {
   "Germany::AGB": {
-    "content_hash": "1980727eb6ef9531dcbaec3636e36184c70a8b79a990e41beb8c1746dde15f00",
-    "last_checked": "2026-10-05T16:40:33Z",
-    "last_changed": "2026-10-04T15:03:44Z"
+    "content_hash": "dc7d9b74b04467720731e3f4611855c82bc2cef69fd16260fbf194378eedd44b",
+    "last_checked": "2026-12-14T18:44:19Z",
+    "last_changed": "2026-12-14T18:44:19Z"
   },
   "Germany::ReturnPage": {
-    "content_hash": "8843c471f2f41d98e93044f7c53a81a37c1a8ae9573d4eb4a971f516d0d1234f",
-    "last_checked": "2026-10-05T16:40:33Z",
-    "last_changed": "2026-10-04T15:03:44Z"
+    "content_hash": "298d07b86ab83f3938ea4bf81dcc95189906a4046e2833ee36f81c4377cd55c5",
+    "last_checked": "2026-12-14T18:44:19Z",
+    "last_changed": "2026-12-14T18:44:19Z"
   },
   "Germany::WithdrawalRightPage": {
-    "content_hash": "5416de570878447bafff31b9ef43ec51c859eb5e67c36fb73c718323314dc904",
-    "last_checked": "2026-10-05T16:40:33Z",
-    "last_changed": "2026-10-04T15:03:44Z"
+    "content_hash": "b0b7544b5a0de0432119b9692e53b620a8973b412fd6912f1d47363d2f46e93e",
+    "last_checked": "2026-12-14T18:44:19Z",
+    "last_changed": "2026-12-14T18:44:19Z"
   },
   "Germany::WithdrawalForm": {
-    "content_hash": "8ac92186ba92ee5971311ce0e4ca319eb8aac90dd07d3b0857b957f8264ed02d",
-    "last_checked": "2026-10-05T16:40:33Z",
-    "last_changed": "2026-10-04T15:03:44Z"
+    "content_hash": "769e4f7a218407e7d921413ea43ebae20c88c77accb8f05fe6b87bc4cbf8717a",
+    "last_checked": "2026-12-14T18:44:19Z",
+    "last_changed": "2026-12-14T18:44:19Z"
   },
   "Germany::DHL_Paket": {
     "content_hash": "fe0be565064a79282cbc9726f9e748a35a389776cccf32cabbc7ecf93de02b06",
-    "last_checked": "2026-10-05T16:40:33Z",
+    "last_checked": "2026-12-14T18:44:19Z",
     "last_changed": "2026-10-04T15:03:44Z"
   },
   "Netherlands::ACM_Official": {
-    "content_hash": "e219cee5822de28e77ad0a1e617a1c899eb066336793a5c754b336b9de08ca10",
-    "last_checked": "2026-10-05T16:40:33Z",
-    "last_changed": "2026-10-04T15:03:44Z"
+    "content_hash": "7099d2be6709a18fedbf73c5e21f2a9938832c619d6cd3aa51387f6d1b2607f2",
+    "last_checked": "2026-12-14T18:44:19Z",
+    "last_changed": "2026-12-14T18:44:19Z"
   },
   "Netherlands::BW_Boek6": {
-    "content_hash": "46db0a0204a6c5fc849720cf944cdc78589808519b319f908f641582305471a0",
-    "last_checked": "2026-10-05T16:25:09Z",
-    "last_changed": "2026-10-05T16:25:09Z"
+    "content_hash": "39c1c632411bf7449b6a6d17c95a6657474069feb98473c6fc7f0277755abcf6",
+    "last_checked": "2026-12-14T18:44:19Z",
+    "last_changed": "2026-12-14T18:44:19Z"
   },
   "Germany::VAT_DE_Official": {
     "content_hash": "70c4988abd1273ff0f4d5bbd9eed26c1bd28a63cbedb29e8632d6c255e633e84",
@@ -41,18 +41,18 @@
   },
   "Netherlands::VAT_NL_Official": {
     "content_hash": "5a21afbd8ef914c67fb8a6c926908a19cb5a1eb1fc62a6532a0c6a5e7b379352",
-    "last_checked": "2026-10-05T16:40:33Z",
+    "last_checked": "2026-12-14T18:44:19Z",
     "last_changed": "2026-10-04T15:52:50Z"
   },
   "France::Giant_FR_CGV": {
-    "content_hash": "0f4b272fccf45ba3c9f8783d142a83327308d674f05f6a65298e676ee55ec471",
-    "last_checked": "2026-10-05T16:40:33Z",
-    "last_changed": "2026-10-05T16:40:33Z"
+    "content_hash": "124e1ee5e9a6769d10a1e213db42e000c89eb0250f4e3a2ffadd6de213ff8296",
+    "last_checked": "2026-12-14T18:44:19Z",
+    "last_changed": "2026-12-14T18:44:19Z"
   },
   "France::ServicePublic_Retractation": {
-    "content_hash": "3704b102f3f7711184a89778db08778fbcd45e12d5e19326d4b9b4231c48f06c",
-    "last_checked": "2026-10-05T16:40:33Z",
-    "last_changed": "2026-10-05T16:40:33Z"
+    "content_hash": "75c1137396a31adaff5468d2ddff966cc1bf2e915dafdbe0500c69818a041a9a",
+    "last_checked": "2026-12-14T18:44:19Z",
+    "last_changed": "2026-12-14T18:44:19Z"
   },
   "France::DGCCRF_Retractation": {
     "content_hash": "31e8fc2a808243f15ade1a6d8ff31a085f094bd39baf63e3d62fbf665aaf323a",
